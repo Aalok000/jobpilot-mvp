@@ -1,0 +1,12 @@
+{
+  "name": "jobpilot-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first, fixture-only resume matching and application workflow MVP",
+  "scripts": {
+    "test": "node --test tests/app.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
